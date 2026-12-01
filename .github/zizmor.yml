@@ -6,3 +6,11 @@ rules:
       policies:
         # Require actions to be pinned to a ref (tag or branch), not floating.
         "*": ref-pin
+  dependabot-cooldown:
+    config:
+      # dependabot.yml intentionally sets semver-patch-days: 3 (GitHub's own
+      # Dependabot default) for faster patch-level cooldown, while
+      # default-days/semver-minor-days/semver-major-days stay at >=7. Lower
+      # zizmor's minimum-acceptable-days threshold to 3 to match that
+      # intentional policy instead of flagging it as insufficient.
+      days: 3
