@@ -37,7 +37,7 @@ thiserror = "2.0"
 tokio = { version = "1", features = ["rt-multi-thread", "net", "time"] }
 ureq = "3"
 url = "2"
-walkdir = "2.5"
+walkdir = "3.1"
 
 # Dev-only dependencies shared across crates.
 tempfile = "3.23"
